@@ -1,5 +1,5 @@
 <h1>🐶 팀 소개</h1>
-<a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/%F0%9F%90%B6-%ED%8C%80-%EC%86%8C%EA%B0%9C">시고르자브종</a>
+<a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/%F0%9F%90%B6-%ED%8C%80-%EC%86%8C%EA%B0%9C">시고르자브종 팀 알아보기</a>
 
 <h1>🚩 팀 규칙</h1>
 <ul>
