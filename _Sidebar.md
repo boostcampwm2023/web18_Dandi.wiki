@@ -12,6 +12,9 @@
 <ul>
   <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차 데일리 스크럼</a></li>
 </ul>
+<ul>
+  <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차 데일리 스크럼</a></li>
+</ul>
 
 <h1>📕 팀 회고</h1>
 <ul>
