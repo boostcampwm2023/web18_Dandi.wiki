@@ -30,6 +30,6 @@
 </ul>
 <h1>👤 개인 회고</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 개인 회고</a></li>
+  <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">3주차 개인 회고</a></li>
 </ul>
 
