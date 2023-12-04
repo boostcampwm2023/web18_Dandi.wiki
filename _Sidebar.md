@@ -21,6 +21,10 @@
 <ul>
  <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">4주차 데일리 스크럼</a></li>
 </ul>
+<ul>
+ <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">5주차 데일리 스크럼</a></li>
+</ul>
+
 <h1>📕 팀 회고</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a></li>
@@ -31,6 +35,8 @@
 <ul>
   <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">3주차 팀 회고</a></li>
 </ul>
+
+
 <h1>👤 개인 회고</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">3주차 개인 회고</a></li>
