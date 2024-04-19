@@ -41,7 +41,9 @@
 <ul>
   <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차 팀 회고</a></li>
 </ul>
-
+<ul>
+  <li><a href="https://github.com/boostcampwm2023/web18_Dandi/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차 팀 회고</a></li>
+</ul>
 
 
 <h1>👤 개인 회고</h1>
